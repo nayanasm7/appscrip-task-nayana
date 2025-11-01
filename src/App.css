@@ -1,0 +1,52 @@
+/* Global */
+:root{
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #111827;
+}
+*{box-sizing:border-box}
+body,html,#root{height:100%; margin:0; font-family: 'Roboto', Arial, sans-serif; background:var(--bg);}
+.app{min-height:100%; display:flex; flex-direction:column;}
+
+
+
+/* Main layout */
+.main-content{
+  display:flex;
+  gap:24px;
+  padding:28px;
+  flex:1;
+  align-items:flex-start;
+}
+.left-col{
+  width:260px;
+}
+.right-col{
+  flex:1;
+  min-width:0;
+}
+
+
+.toolbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:16px;
+}
+.toolbar-actions select{padding:6px 8px}
+
+
+
+/* Responsive */
+/*@media (max-width: 1024px){
+  .product-grid{ grid-template-columns: repeat(2, 1fr); }
+  .left-col{ width:220px; }
+}*/
+/*@media (max-width: 640px){
+  .main-content{ padding:16px; flex-direction:column; }
+  .left-col{ width:100%; order:2; }
+  .right-col{ order:1; }
+  .product-grid{ grid-template-columns: 1fr; }
+  .search input{ width:160px; }
+}*/

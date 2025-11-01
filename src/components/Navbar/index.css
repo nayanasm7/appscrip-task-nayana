@@ -1,0 +1,29 @@
+.nav-conatiner{
+    min-height: 5vh;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+ .heading{
+color: black;
+  text-align: center;
+}
+ .navbar{
+  display: flex; 
+  flex-direction: column;
+}
+ .nav-list-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    align-items: center;
+}
+.nav-item{
+    align-items: center; 
+    padding-left: 5px;
+    
+}
+.nav-item {
+    margin-left: 10px;
+    color: black;
+}
